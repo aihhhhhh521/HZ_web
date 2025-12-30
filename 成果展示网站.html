@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   边缘环境群体智能感知与能力增强关键技术结项成果展示
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+  <style>
+   body { font-family: 'Noto Sans SC', sans-serif; }
+        .bit-green { color: #006439; }
+        .bg-bit-green { background-color: #006439; }
+        .section-title { position: relative; display: inline-block; margin-bottom: 2rem; }
+        .section-title::after { content: ''; display: block; width: 60px; height: 4px; background: #006439; margin-top: 8px; }
+        .img-placeholder { background-color: #e2e8f0; display: flex; align-items: center; justify-content: center; color: #64748b; font-weight: bold; border: 2px dashed #cbd5e1; }
+        .timeline-item { position: relative; padding-left: 1.5rem; border-left: 2px solid #e5e7eb; padding-bottom: 1.5rem; }
+        .timeline-item::before { content: ''; position: absolute; left: -0.4rem; top: 0.2rem; width: 0.8rem; height: 0.8rem; background: #006439; border-radius: 50%; }
+
+        /* -------- Visual readability improvements (UI only) -------- */
+        html { scroll-behavior: smooth; }
+        body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; font-size: 16px; line-height: 1.75; }
+        @media (min-width: 768px) { body { font-size: 16.5px; } }
+        @media (min-width: 1024px) { body { font-size: 17px; } }
+        p, li { line-height: 1.75; }
+        /* Tailwind-like helpers used in markup */
+        .text-bit-green { color: #006439; }
+        .border-bit-green { border-color: #006439; }
+        .hover\:text-bit-green:hover { color: #006439; }
+        /* Better disclosure widgets */
+        details > summary { list-style: none; }
+        details > summary::-webkit-details-marker { display: none; }
+
+  </style>
+  <link href="site_assets/favicon.png" id="site-favicon" rel="icon"/>
+  <script id="site-asset-config">
+   window.SITE_ASSETS = window.SITE_ASSETS || {};
+window.SITE_ASSETS.favicon = window.SITE_ASSETS.favicon || 'site_assets/favicon.png';
+window.PROJECT_DEMO_VIDEO_URL = window.PROJECT_DEMO_VIDEO_URL || 'site_assets/videos/display_video.mp4';
+window.SITE_ASSETS.achievementFallback = window.SITE_ASSETS.achievementFallback || 'site_assets/images/placeholder.png';
+window.SITE_ASSETS.achievementImages = Object.assign({}, {
+  "res01_method": "site_assets/images/res01_method.png",
+  "res01_effect": "site_assets/images/res01_effect.png",
+  "res02_method": "site_assets/images/res02_method.png",
+  "res02_effect": "site_assets/images/res02_effect.png",
+  "res03_method": "site_assets/images/res03_method.png",
+  "res03_effect": "site_assets/images/res03_effect.png",
+  "res04_method": "site_assets/images/res04_method.png",
+  "res04_effect": "site_assets/images/res04_effect.png",
+  "res05_method": "site_assets/images/res05_method.png",
+  "res05_effect": "site_assets/images/res05_effect.png",
+  "res06_method": "site_assets/images/res06_method.png",
+  "res06_effect": "site_assets/images/res06_effect.png",
+  "res07_method": "site_assets/images/res07_method.png",
+  "res07_effect": "site_assets/images/res07_effect.png",
+  "res08_method": "site_assets/images/res08_method.png",
+  "res08_effect": "site_assets/images/res08_effect.png"
+}, window.SITE_ASSETS.achievementImages || {});
+  </script>
+ </head>
+ <body class="bg-gray-50 text-gray-800">
+  <nav class="bg-white shadow-md fixed w-full z-50">
+   <div class="container mx-auto px-6 h-20 flex justify-between items-center">
+    <div class="flex items-center space-x-4">
+     <div>
+      <img class="w-10 h-10 rounded-full flex items-center justify-center text-white font-bold" src="site_assets/favicon.png"/>
+     </div>
+     <div class="text-xl font-bold text-gray-800">
+      联合基金项目成果展示
+     </div>
+    </div>
+    <div class="hidden md:flex space-x-8 text-gray-600 font-medium">
+     <a class="hover:text-bit-green transition" href="#info">
+      项目概况
+     </a>
+     <a class="hover:text-bit-green transition" href="#achievements">
+      科技成果
+     </a>
+     <a class="hover:text-bit-green transition" href="#applications">
+      应用演示
+     </a>
+     <a class="hover:text-bit-green transition" href="#team">
+      项目团队
+     </a>
+     <a class="hover:text-bit-green transition" href="#papers">
+      学术产出
+     </a>
+    </div>
+   </div>
+  </nav>
+  <header class="relative h-[500px] flex items-center justify-center bg-gray-900 text-white pt-20">
+   <div class="absolute inset-0 bg-gradient-to-r from-green-900 to-black opacity-80 z-10">
+   </div>
+   <img alt="科技背景" class="absolute inset-0 w-full h-full object-cover z-0" src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-1.2.1&amp;auto=format&amp;fit=crop&amp;w=1920&amp;q=80"/>
+   <div class="relative z-20 text-center container px-6">
+    <span class="bg-bit-green px-3 py-1 text-sm rounded uppercase tracking-wider mb-4 inline-block">
+     国家自然科学基金｜区域创新发展联合基金｜重点支持项目
+    </span>
+    <h1 class="text-4xl md:text-5xl font-bold mb-6 leading-tight">
+     边缘环境群体智能感知与能力增强关键技术
+    </h1>
+    <p class="text-base text-gray-300 max-w-3xl mx-auto mb-2">
+     英文名称：Key Technologies for Intelligent Mobile Crowdsensing and Capability Enhancement on Edge
+    </p>
+    <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+     牵头单位：北京理工大学  |  项目编号：U21A200615
+    </p>
+   </div>
+  </header>
+  <section class="py-20 bg-white" id="info">
+   <div class="container mx-auto px-6">
+    <h2 class="text-3xl font-bold text-gray-900 section-title">
+     01 项目概况
+    </h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+     <div class="bg-gray-50 p-6 rounded-lg border-l-4 border-bit-green h-fit">
+      <div class="mb-6">
+       <h4 class="text-gray-500 text-sm uppercase">
+        项目周期
+       </h4>
+       <p class="text-lg font-bold">
+        2022年01月01日 - 2025年12月31日
+       </p>
+      </div>
+      <div class="mb-6">
+       <h4 class="text-gray-500 text-sm uppercase">
+        项目性质
+       </h4>
+       <p class="text-lg font-bold">
+        联合基金项目｜重点支持项目
+       </p>
+       <p class="text-gray-500 text-sm mt-1">
+        申请代码：F0608｜资助经费：285 万元
+       </p>
+      </div>
+      <div>
+       <h4 class="text-gray-500 text-sm uppercase">
+        核心技术指标
+       </h4>
+       <p class="text-lg font-bold">
+        4大研究内容 / 8项关键技术
+       </p>
+      </div>
+     </div>
+     <div class="md:col-span-2 text-gray-600 leading-relaxed text-justify">
+      <p class="mb-4">
+       本项目针对浙江省提升数字治理能力的需求，聚焦于复杂边缘环境中的“移动群体感知”与能力增强。项目旨在解决群体部署难、数据感知繁、计算能力弱三大技术挑战。从感知侧，通过人机协同（智能手机人群与无人机/车机群）实现对物理空间的长时间、大范围、深层次信息获取；从计算侧，依托边缘智能与群体智能，对异质多源数据进行高效分析。
+      </p>
+      <p class="mb-4">
+       项目围绕<strong>“移动群体部署—移动群体感知—移动群体计算”</strong>三条主线展开，并研制基于MEMS阵列的多模态生化类危险品智能传感器。最终形成一套面向泛在边缘环境的智能感知与协同计算系统，服务于反恐防暴、大规模公共安全事件处置等典型场景，助力“平安浙江”建设。
+      </p>
+      <p>
+       本网站作为项目结项成果展示平台，将从科技创新、系统应用、团队建设及学术产出四个维度，全方位呈现项目执行期内的关键突破与实证效果。
+      </p>
+     </div>
+    </div>
+   </div>
+  </section>
+  <section class="py-20 bg-gray-100" id="achievements">
+   <div class="container mx-auto px-6">
+    <h2 class="text-3xl font-bold text-gray-900 section-title">
+     02 重要科技成果
+    </h2>
+    <div class="space-y-16">
+     <div class="bg-white/0">
+      <div class="mb-5">
+       <h3 class="text-xl font-bold text-gray-900">
+        研究内容一：大规模移动人机群体部署技术
+       </h3>
+       <p class="text-base text-gray-600 mt-2 leading-relaxed">
+        解决群体高效部署困难的问题，聚焦于人机互补的优选机制与复杂约束下的协同轨迹规划。
+       </p>
+      </div>
+      <div class="space-y-12">
+       <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200">
+        <div class="p-6 border-b border-gray-100">
+         <div class="flex items-center mb-2">
+          <span class="bg-bit-green text-white text-xs font-bold px-2 py-1 rounded mr-3">
+           成果 01
+          </span>
+          <h3 class="text-xl font-bold text-gray-800">
+           互补增强的最小经验熵鲁棒人机群体优选方法
+          </h3>
+         </div>
+         <p class="text-gray-600 text-base leading-relaxed mt-3">
+          针对群体种类繁杂、能力差异大的问题，提出经验熵驱动的迭代趋优人群选择机制与长期目标导向的分布鲁棒机群选择方法。构建合作马尔科夫博弈模型，联合优化长期感知收益与公平性。基于真实数据集验证，该方法在系统感知收益与经验熵指标上分别提升10.2%和11.9%，有效增强了复杂边缘环境下群体感知的稳定性与可靠性。
+         </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-0">
+         <div class="p-4 bg-gray-50 border-r border-gray-100">
+          <img alt="成果01 方法示意" class="h-64 w-full object-contain bg-white rounded" data-asset="res01_method" src="site_assets/images/placeholder.png"/>
+          <p class="text-center text-sm text-gray-500 mt-2">
+           图1-1：多智能体强化学习框架JDRL
+          </p>
+         </div>
+         <div class="p-4 bg-gray-50">
+          <img alt="成果01 效果示意" class="h-64 w-full object-contain bg-white rounded" data-asset="res01_effect" src="site_assets/images/placeholder.png"/>
+          <p class="text-center text-sm text-gray-500 mt-2">
+           图1-2：优选策略与收益覆盖对比
+          </p>
+         </div>
+        </div>
+       </div>
+       <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200">
+        <div class="p-6 border-b border-gray-100">
+         <div class="flex items-center mb-2">
+          <span class="bg-bit-green text-white text-xs font-bold px-2 py-1 rounded mr-3">
+           成果 02
+          </span>
+          <h3 class="text-xl font-bold text-gray-800">
+           资源受限条件下多目标分布式动态轨迹规划策略
+          </h3>
+         </div>
+         <p class="text-gray-600 text-base leading-relaxed mt-3">
+          针对多无人机在城市级感知任务中面临的动态环境与能量约束，提出多任务约束多智能体强化学习方法（MCMU）。将移动、感知与充电纳入联合决策空间，采用原始-对偶优化机制动态调节约束权重。实验表明，该方法在严格满足充电预算的前提下，长期感知效益提升12%-25%，实现了大规模机群的智能协同部署。
+         </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-0">
+         <div class="p-4 bg-gray-50 border-r border-gray-100">
+          <img alt="成果02 方法示意" class="h-64 w-full object-contain bg-white rounded" data-asset="res02_method" src="site_assets/images/placeholder.png"/>
+          <p class="text-center text-sm text-gray-500 mt-2">
+           图2-1：多任务约束强化学习轨迹规划框架
+          </p>
+         </div>
+         <div class="p-4 bg-gray-50">
+          <img alt="成果02 效果示意" class="h-64 w-full object-contain bg-white rounded" data-asset="res02_effect" src="site_assets/images/placeholder.png"/>
+          <p class="text-center text-sm text-gray-500 mt-2">
+           图2-2：多机协同覆盖与充电调度效果
+          </p>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+     <div class="bg-white/0">
+      <div class="mb-5">
+       <h3 class="text-xl font-bold text-gray-900">
+        研究内容二：面向场景迁移的多模数据融合与压缩感知
+       </h3>
+       <p class="text-base text-gray-600 mt-2 leading-relaxed">
+        解决数据感知繁杂问题，聚焦于跨域特征对齐、模型迁移与高鲁棒性压缩感知。
+       </p>
+      </div>
+      <div class="space-y-12">
+       <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200">
+        <div class="p-6 border-b border-gray-100">
+         <div class="flex items-center mb-2">
+          <span class="bg-bit-green text-white text-xs font-bold px-2 py-1 rounded mr-3">
+           成果 03
+          </span>
+          <h3 class="text-xl font-bold text-gray-800">
+           面向多场景的多模数据特征融合与模型迁移技术
+          </h3>
+         </div>
+         <p class="text-gray-600 text-base leading-relaxed mt-3">
+          针对标注数据稀缺与场景分布偏差，提出语言-视觉联合学习范式（BorLan）与主动迁移学习方法（RIPU）。利用预训练语言模型增强视觉特征提取，并通过区域纯度与不确定性采样实现高效标注。在跨域语义分割任务（如GTAV→Cityscapes）中，平均准确率显著提升，有效解决了白天/黑夜等跨场景感知难题。
+         </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-0">
+         <div class="p-4 bg-gray-50 border-r border-gray-100">
+          <img alt="成果03 方法示意" class="h-64 w-full object-contain bg-white rounded" data-asset="res03_method" src="site_assets/images/placeholder.png"/>
+          <p class="text-center text-sm text-gray-500 mt-2">
+           图3-1：语言-视觉联合学习范式架构
+          </p>
+         </div>
+         <div class="p-4 bg-gray-50">
+          <img alt="成果03 效果示意" class="h-64 w-full object-contain bg-white rounded" data-asset="res03_effect" src="site_assets/images/placeholder.png"/>
+          <p class="text-center text-sm text-gray-500 mt-2">
+           图3-2：基于区域纯度的主动迁移学习效果
+          </p>
+         </div>
+        </div>
+       </div>
+       <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200">
+        <div class="p-6 border-b border-gray-100">
+         <div class="flex items-center mb-2">
+          <span class="bg-bit-green text-white text-xs font-bold px-2 py-1 rounded mr-3">
+           成果 04
+          </span>
+          <h3 class="text-xl font-bold text-gray-800">
+           基于因果启发的异常共生高鲁棒压缩感知方法
+          </h3>
+         </div>
+         <p class="text-gray-600 text-base leading-relaxed mt-3">
+          针对边缘感知数据差异大及异常值干扰，提出因果启发的表征学习框架（CIRL）。通过因果干预与对抗掩码分离因果与非因果因素，确保压缩特征对任务的因果充分性。在50%以上压缩率下，该方法在PACS跨域数据集上实现了同期最优的泛化性能，大幅降低了边缘侧传输与存储开销。
+         </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-0">
+         <div class="p-4 bg-gray-50 border-r border-gray-100">
+          <img alt="成果04 方法示意" class="h-64 w-full object-contain bg-white rounded" data-asset="res04_method" src="site_assets/images/placeholder.png"/>
+          <p class="text-center text-sm text-gray-500 mt-2">
+           图4-1：因果启发的表征学习框架
+          </p>
+         </div>
+         <div class="p-4 bg-gray-50">
+          <img alt="成果04 效果示意" class="h-64 w-full object-contain bg-white rounded" data-asset="res04_effect" src="site_assets/images/placeholder.png"/>
+          <p class="text-center text-sm text-gray-500 mt-2">
+           图4-2：压缩感知重建与异常鲁棒性对比
+          </p>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+     <div class="bg-white/0">
+      <div class="mb-5">
+       <h3 class="text-xl font-bold text-gray-900">
+        研究内容三：边缘异构设备联邦学习与群体特征识别
+       </h3>
+       <p class="text-base text-gray-600 mt-2 leading-relaxed">
+        解决边缘计算能力不足的问题，聚焦于多目标协同优化与时空关联的群体行为识别。
+       </p>
+      </div>
+      <div class="space-y-12">
+       <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200">
+        <div class="p-6 border-b border-gray-100">
+         <div class="flex items-center mb-2">
+          <span class="bg-bit-green text-white text-xs font-bold px-2 py-1 rounded mr-3">
+           成果 05
+          </span>
+          <h3 class="text-xl font-bold text-gray-800">
+           基于边缘异构设备匹配与多目标优化的联邦学习技术
+          </h3>
+         </div>
+         <p class="text-gray-600 text-base leading-relaxed mt-3">
+          针对边缘环境下的计算资源异构性，构建了面向多目标（模型精度、训练时间、能耗）的联邦学习任务调度框架。利用非支配层链表算法求解多目标优化问题，并结合异构设备特征（如CPU/GPU/NPU差异）进行任务匹配。实现了在资源受限边缘网络中高效、低延迟的协同模型训练，支持批流融合的复杂计算任务。
+         </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-0">
+         <div class="p-4 bg-gray-50 border-r border-gray-100">
+          <img alt="成果05 方法示意" class="h-64 w-full object-contain bg-white rounded" data-asset="res05_method" src="site_assets/images/placeholder.png"/>
+          <p class="text-center text-sm text-gray-500 mt-2">
+           图5-1：多目标优化联邦学习架构
+          </p>
+         </div>
+         <div class="p-4 bg-gray-50">
+          <img alt="成果05 效果示意" class="h-64 w-full object-contain bg-white rounded" data-asset="res05_effect" src="site_assets/images/placeholder.png"/>
+          <p class="text-center text-sm text-gray-500 mt-2">
+           图5-2：资源分配优化与训练收敛曲线
+          </p>
+         </div>
+        </div>
+       </div>
+       <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200">
+        <div class="p-6 border-b border-gray-100">
+         <div class="flex items-center mb-2">
+          <span class="bg-bit-green text-white text-xs font-bold px-2 py-1 rounded mr-3">
+           成果 06
+          </span>
+          <h3 class="text-xl font-bold text-gray-800">
+           基于时空融合图神经网络的群体特征识别方法
+          </h3>
+         </div>
+         <p class="text-gray-600 text-base leading-relaxed mt-3">
+          针对群体行为识别中时空关联挖掘不足的问题，提出结合注意力机制的3D-CNN与时空融合图神经网络（GNN）。通过并行处理时空图聚合单帧空间特征与多帧时间特征，建立涵盖群体密度、运动信息熵等的高阶张量模型。该方法有效提升了对非法聚集、快速奔跑等异常群体行为的识别准确率与可解释性。
+         </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-0">
+         <div class="p-4 bg-gray-50 border-r border-gray-100">
+          <img alt="成果06 方法示意" class="h-64 w-full object-contain bg-white rounded" data-asset="res06_method" src="site_assets/images/placeholder.png"/>
+          <p class="text-center text-sm text-gray-500 mt-2">
+           图6-1：时空融合图神经网络结构
+          </p>
+         </div>
+         <div class="p-4 bg-gray-50">
+          <img alt="成果06 效果示意" class="h-64 w-full object-contain bg-white rounded" data-asset="res06_effect" src="site_assets/images/placeholder.png"/>
+          <p class="text-center text-sm text-gray-500 mt-2">
+           图6-2：群体异常行为识别效果
+          </p>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+     <div class="bg-white/0">
+      <div class="mb-5">
+       <h3 class="text-xl font-bold text-gray-900">
+        研究内容四：面向泛在边缘环境的感知与计算系统
+       </h3>
+       <p class="text-base text-gray-600 mt-2 leading-relaxed">
+        聚焦于新型MEMS传感终端研制与端到端系统集成，服务于反恐防暴应用。
+       </p>
+      </div>
+      <div class="space-y-12">
+       <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200">
+        <div class="p-6 border-b border-gray-100">
+         <div class="flex items-center mb-2">
+          <span class="bg-bit-green text-white text-xs font-bold px-2 py-1 rounded mr-3">
+           成果 07
+          </span>
+          <h3 class="text-xl font-bold text-gray-800">
+           基于MEMS阵列的多模态生化类危险品智能传感终端
+          </h3>
+         </div>
+         <p class="text-gray-600 text-base leading-relaxed mt-3">
+          研制了基于薄膜体声波谐振器（FBAR）阵列的小型化多模态传感器。利用质量负载引起的频率偏移实现对VOCs气体的定性定量检测，灵敏度达85.45 Hz/ppm。通过集成温湿度补偿与锁相环解频电路，解决了交叉响应与环境干扰问题。该终端体积小、响应快，可搭载于无人机/车，实现对爆炸物前体及危险化学品的痕量探测。
+         </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-0">
+         <div class="p-4 bg-gray-50 border-r border-gray-100">
+          <img alt="成果07 方法示意" class="h-64 w-full object-contain bg-white rounded" data-asset="res07_method" src="site_assets/images/placeholder.png"/>
+          <p class="text-center text-sm text-gray-500 mt-2">
+           图7-1：FBAR多模态传感器阵列原理
+          </p>
+         </div>
+         <div class="p-4 bg-gray-50">
+          <img alt="成果07 效果示意" class="h-64 w-full object-contain bg-white rounded" data-asset="res07_effect" src="site_assets/images/placeholder.png"/>
+          <p class="text-center text-sm text-gray-500 mt-2">
+           图7-2：多气体分类与特征指纹图谱
+          </p>
+         </div>
+        </div>
+       </div>
+       <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200">
+        <div class="p-6 border-b border-gray-100">
+         <div class="flex items-center mb-2">
+          <span class="bg-bit-green text-white text-xs font-bold px-2 py-1 rounded mr-3">
+           成果 08
+          </span>
+          <h3 class="text-xl font-bold text-gray-800">
+           面向反恐防暴的移动群体感知与协同计算系统
+          </h3>
+         </div>
+         <p class="text-gray-600 text-base leading-relaxed mt-3">
+          构建了集“部署-感知-计算”于一体的仿真与实战系统原型。系统集成了人机优选调度、多模态感知、联邦学习优化及气体扩散模拟等核心模块。提供标准化的数据接口与可视化界面，支持无人机/车轨迹控制、视频流分析及危险源定位。在“杭州世纪中心异常包裹”模拟场景中，验证了全链路的应急处置能力。
+         </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-0">
+         <div class="p-4 bg-gray-50 border-r border-gray-100">
+          <img alt="成果08 方法示意" class="h-64 w-full object-contain bg-white rounded" data-asset="res08_method" src="site_assets/images/placeholder.png"/>
+          <p class="text-center text-sm text-gray-500 mt-2">
+           图8-1：系统整体架构与模块交互
+          </p>
+         </div>
+         <div class="p-4 bg-gray-50">
+          <img alt="成果08 效果示意" class="h-64 w-full object-contain bg-white rounded" data-asset="res08_effect" src="site_assets/images/placeholder.png"/>
+          <p class="text-center text-sm text-gray-500 mt-2">
+           图8-2：反恐防暴场景系统运行界面
+          </p>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section>
+  <section class="py-20 bg-white" id="applications">
+   <div class="container mx-auto px-6">
+    <h2 class="text-3xl font-bold text-gray-900 section-title">
+     03 典型应用与演示
+    </h2>
+    <div class="flex flex-col md:flex-row gap-10 items-start">
+     <div class="w-full md:w-3/5">
+      <div class="aspect-video bg-gray-900 rounded-lg flex items-center justify-center relative shadow-2xl overflow-hidden">
+       <video class="w-full h-full object-contain bg-black" controls="" id="demoVideo" playsinline="" preload="metadata" src="site_assets/videos/display_video.mp4">
+       </video>
+      </div>
+     </div>
+     <div class="w-full md:w-2/5">
+      <h3 class="text-2xl font-bold mb-4 text-gray-800">
+       杭州世纪中心异常包裹应急处置仿真
+      </h3>
+      <div class="prose text-gray-600 leading-relaxed text-base">
+       <p class="mb-3">
+        本项目选取浙江省杭州世纪中心附近街区为场景，模拟2025年某日晚间发现疑似爆炸物包裹的应急处置全过程。系统联动地面警力、无人车与无人机群，利用多模态视觉与气味传感器完成全流程智能处置。
+       </p>
+       <p class="mb-2 font-bold text-gray-800">
+        处置流程关键节点：
+       </p>
+       <ul class="space-y-2 mb-4 list-disc pl-4">
+        <li>
+         <span class="font-semibold text-bit-green">
+          T+10s 警情响应：
+         </span>
+         系统启动爆炸物响应预案，判定存在生化泄露风险。
+        </li>
+        <li>
+         <span class="font-semibold text-bit-green">
+          T+25s 人机优选：
+         </span>
+         启动智能调度（Tech 1.1），优选无人机（UAV-01）与无人车（UGV-03/04）编组，规划最优路径（Tech 1.2）并调配地面警力增援。
+        </li>
+        <li>
+         <span class="font-semibold text-bit-green">
+          T+128s 现场感知：
+         </span>
+         设备抵达，启动多模感知推理（Tech 2.1），对现场进行RGB视频+轨迹分析，完成语义分割与目标追踪。
+        </li>
+        <li>
+         <span class="font-semibold text-bit-green">
+          T+145s 联邦学习：
+         </span>
+         边缘端启动联邦学习（Tech 3.1），无人车集群训练单体精度提升至88%，无人机接入后轻量模型精度提升至82%，实现资源负载优化。
+        </li>
+        <li>
+         <span class="font-semibold text-bit-green">
+          T+155s 精细锁定：
+         </span>
+         结合视觉特征与气味传感器数据（TNT特征指纹，Tech 3.2/4.1），成功锁定嫌疑人B（匹配度95%）。
+        </li>
+        <li>
+         <span class="font-semibold text-bit-green">
+          T+168s 收网：
+         </span>
+         警方根据系统指引成功逮捕嫌疑人，任务终止。
+        </li>
+       </ul>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section>
+ <section class="py-20 bg-gray-50" id="team">
+ <div class="container mx-auto px-6">
+  <h2 class="text-3xl font-bold text-gray-900 section-title mb-12">
+   04 项目团队与合作单位
+  </h2>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+   <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+    <div class="text-sm text-bit-green font-bold uppercase mb-2 tracking-wider">
+     项目负责人
+    </div>
+    <div class="text-2xl font-bold text-gray-900 mb-1">
+     刘驰
+    </div>
+    <div class="text-gray-700 font-medium">
+     北京理工大学｜计算机学院
+    </div>
+    <div class="text-gray-600 text-base mt-4 leading-relaxed">
+     教授、博导、副院长
+     <br/>
+     国家优秀青年科学基金获得者
+    </div>
+    <div class="text-gray-500 text-base mt-3 flex items-center">
+     <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+     chiliu@bit.edu.cn
+    </div>
+   </div>
+   <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100 md:col-span-2 hover:shadow-md transition-shadow">
+    <div class="text-sm text-bit-green font-bold uppercase mb-2 tracking-wider">
+     团队构成概览
+    </div>
+    <div class="text-gray-700 text-base leading-relaxed mb-6">
+     项目团队由北京理工大学牵头，深度联合浙江大学与上海交通大学共同攻关。团队汇聚了物联网、大数据、边缘计算、MEMS传感器等跨学科领域的顶尖专家学者。
+     <span class="block mt-2 font-medium text-gray-900">
+      人才培养成果：共计培养博士后1名，博士研究生8名，硕士研究生14名。
+     </span>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+     <div class="bg-gray-50 p-4 rounded-lg border border-gray-200">
+      <div class="text-xs text-gray-500 uppercase mb-1 font-medium">
+       北京理工大学 (牵头)
+      </div>
+      <div class="font-bold text-gray-900">
+       李爽、赵健鑫
+      </div>
+     </div>
+     <div class="bg-gray-50 p-4 rounded-lg border border-gray-200">
+      <div class="text-xs text-gray-500 uppercase mb-1 font-medium">
+       浙江大学 (合作)
+      </div>
+      <div class="font-bold text-gray-900">
+       曹云琦、喻洁
+      </div>
+     </div>
+     <div class="bg-gray-50 p-4 rounded-lg border border-gray-200">
+      <div class="text-xs text-gray-500 uppercase mb-1 font-medium">
+       上海交通大学 (合作)
+      </div>
+      <div class="font-bold text-gray-900">
+       金海明、向立瑶、叶南阳
+      </div>
+     </div>
+    </div>
+   </div>
+  </div>
+
+  <div class="grid grid-cols-1 lg:grid-cols-5 gap-8">
+   <div class="lg:col-span-2">
+    <h3 class="text-xl font-bold mb-6 text-gray-900">
+     项目牵头单位
+    </h3>
+    <div class="flex items-center bg-white p-6 rounded-xl shadow-sm border border-gray-100 transition hover:shadow-md">
+     <div class="flex-shrink-0 mr-6">
+      <img alt="北京理工大学 Logo" class="w-20 h-20 rounded-full p-1 border-2 border-gray-100 object-contain bg-white" src="site_assets/favicon.png"/>
+     </div>
+     <div>
+      <div class="text-2xl font-bold text-gray-900 leading-tight">
+       北京理工大学
+      </div>
+      <div class="text-gray-500 font-medium mt-1">
+       Beijing Institute of Technology
+      </div>
+     </div>
+    </div>
+   </div>
+
+   <div class="lg:col-span-3">
+    <h3 class="text-xl font-bold mb-6 text-gray-900">
+     参与合作单位
+    </h3>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+     <div class="flex items-center bg-white p-5 rounded-xl shadow-sm border border-gray-100 transition hover:shadow-md">
+      <div class="flex-shrink-0 w-16 h-16 rounded-full bg-blue-100 flex items-center justify-center mr-5 border-2 border-blue-50 text-blue-900 font-bold text-xl">
+       ZJU
+      </div>
+      <div>
+       <div class="text-lg font-bold text-gray-900 leading-tight">
+        浙江大学
+       </div>
+       <div class="text-gray-500 text-sm font-medium mt-1">
+        Zhejiang University
+       </div>
+      </div>
+     </div>
+
+     <div class="flex items-center bg-white p-5 rounded-xl shadow-sm border border-gray-100 transition hover:shadow-md">
+      <div class="flex-shrink-0 w-16 h-16 rounded-full bg-red-100 flex items-center justify-center mr-5 border-2 border-red-50 text-red-900 font-bold text-xl">
+       SJTU
+      </div>
+      <div>
+       <div class="text-lg font-bold text-gray-900 leading-tight">
+        上海交通大学
+       </div>
+       <div class="text-gray-500 text-sm font-medium mt-1">
+        Shanghai Jiao Tong University
+       </div>
+      </div>
+     </div>
+
+    </div>
+   </div>
+  </div>
+
+ </div>
+</section>
+  <section class="py-20 bg-white" id="papers">
+   <div class="container mx-auto px-6">
+    <h2 class="text-3xl font-bold text-gray-900 section-title">
+     05 学术产出与知识产权
+    </h2>
+    <div class="grid grid-cols-3 gap-6 mb-12">
+     <div class="bg-green-50 p-6 rounded text-center">
+      <div class="text-3xl font-bold text-bit-green mb-1">
+       29
+      </div>
+      <div class="text-sm text-gray-600">
+       发表高水平论文 (篇)
+      </div>
+     </div>
+     <div class="bg-blue-50 p-6 rounded text-center">
+      <div class="text-3xl font-bold text-blue-800 mb-1">
+       15
+      </div>
+      <div class="text-sm text-gray-600">
+       申请发明专利 (项)
+      </div>
+     </div>
+     <div class="bg-purple-50 p-6 rounded text-center">
+      <div class="text-3xl font-bold text-purple-800 mb-1">
+       4
+      </div>
+      <div class="text-sm text-gray-600">
+       软件著作权 (项)
+      </div>
+     </div>
+    </div>
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+     <div class="bg-gray-50 rounded-xl p-6 border border-gray-100">
+      <h3 class="text-xl font-bold mb-3 border-b pb-2">
+       论文发表（CCF-A类等高水平期刊会议）
+      </h3>
+      <input class="w-full px-3 py-2 rounded border border-gray-200 bg-white text-base focus:outline-none focus:ring-2 focus:ring-green-200" id="paper-search" placeholder="搜索论文（作者/题目/会议/年份）" type="search"/>
+      <div class="mt-4 space-y-4 text-base text-gray-700" id="paper-list">
+      </div>
+     </div>
+     <div class="bg-gray-50 rounded-xl p-6 border border-gray-100">
+      <h3 class="text-xl font-bold mb-3 border-b pb-2">
+       专利申请
+      </h3>
+      <input class="w-full px-3 py-2 rounded border border-gray-200 bg-white text-base focus:outline-none focus:ring-2 focus:ring-green-200" id="patent-search" placeholder="搜索专利（发明人/名称/申请号/年份）" type="search"/>
+      <div class="mt-4 space-y-4 text-base text-gray-700" id="patent-list">
+      </div>
+     </div>
+    </div>
+   </div>
+  </section>
+  <footer class="bg-gray-900 text-gray-400 py-10">
+   <div class="container mx-auto px-6 text-center">
+    <p class="mb-2">
+     Copyright © 2025 北京理工大学 LINC All Rights Reserved.
+    </p>
+    <p class="text-sm">
+     地址：北京市海淀区中关村南大街5号
+    </p>
+   </div>
+  </footer>
+  <script>
+   (function () {
+  function $(id) { return document.getElementById(id); }
+
+  var video = null;
+  var placeholder = null;
+
+  function ensure() {
+    video = $("demoVideo");
+    placeholder = $("demoVideoPlaceholder");
+  }
+
+  function showPlaceholder(show) {
+    if (!placeholder) return;
+    placeholder.style.display = show ? "flex" : "none";
+  }
+
+  function setVideoSource(url) {
+    ensure();
+    if (!video) return;
+    video.pause();
+    video.removeAttribute("src");
+    while (video.firstChild) video.removeChild(video.firstChild);
+
+    if (!url) {
+      showPlaceholder(true);
+      return;
+    }
+
+    var source = document.createElement("source");
+    source.src = url;
+    var lower = url.toLowerCase();
+    if (lower.endsWith(".webm")) source.type = "video/webm";
+    else if (lower.endsWith(".ogg") || lower.endsWith(".ogv")) source.type = "video/ogg";
+    else source.type = "video/mp4";
+
+    video.appendChild(source);
+    video.load();
+    showPlaceholder(false);
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    ensure();
+    var preset = (window.PROJECT_DEMO_VIDEO_URL || (video && video.getAttribute("src")) || "").trim();
+    if (preset) {
+      setVideoSource(preset);
+    } else {
+      showPlaceholder(true);
+    }
+    });
+})();
+  </script>
+  <script id="site-asset-apply">
+   (function () {
+  try {
+    var cfg = window.SITE_ASSETS || {};
+    var faviconLink = document.getElementById('site-favicon');
+    if (faviconLink && cfg.favicon) faviconLink.href = cfg.favicon;
+
+    var fallback = cfg.achievementFallback || 'site_assets/images/placeholder.png';
+    var map = cfg.achievementImages || {};
+    document.querySelectorAll('img[data-asset]').forEach(function (img) {
+      var key = img.getAttribute('data-asset');
+      var src = map[key] || fallback;
+      img.src = src;
+      img.onerror = function () { img.src = fallback; };
+    });
+  } catch (e) {
+  }
+})();
+  </script>
+  <script id="outputs-render-script">
+   (function () {
+  // Data populated from the Final Report Template
+  const paperGroups = {
+  "研究内容一：移动群体部署": [
+    "Jiahui Sun; Haiming Jin; Zhaoxing Yang; Lu Su; Xinbing Wang; Optimizing Long-Term Efficiency and Fairness in Ride-Hailing via Joint Order Dispatching and Driver Repositioning, ACM SIGKDD 2022. (CCF-A)",
+    "Guiyun Fan; Haiming Jin; Yiran Zhao; Yiwen Song; Xiaoying Gan; Jiaxin Ding; Lu Su; Xinbing Wang; Joint Order Dispatch and Charging for Electric Self-Driving Taxi Systems, IEEE INFOCOM 2022. (CCF-A)",
+    "Zhaoxing Yang; Haiming Jin; Guiyun Fan; Min Lu; Yiran Liu; Xinlang Yue; Hao Pan; Zhe Xu; Guobin Wu;Qun Li; Xiaotong Wang; Jiecheng Guo; Rethinking Order Dispatching in Online Ride-Hailing Platforms, ACM SIGKDD 2024. (CCF-A)",
+    "Jiahui Sun; Guiyun Fan; Haiming Jin; Yiwen Song; Tianyuan Liu; Chenhao Ying; Yuan Luo; Jie Li; Multi-Task-Oriented UAV Crowd Sensing with Charging Budget Constraint, ACM MOBIHOC 2024. (CCF-B)",
+    "Zhaoxing Yang; Haiming Jin; Yao Tang; Guiyun Fan; Risk-Aware Constrained Reinforcement Learning with Non-Stationary Policies, AAMAS 2024. (CCF-B)",
+    "Jiahui Sun; Haiming Jin; Zhaoxing Yang; Lu Su; Optimizing Long-Term Efficiency and Fairness in Ride-Hailing under Budget Constraint via Joint Order Dispatching and Driver Repositioning, IEEE TKDE, 2024. (CCF-A)"
+  ],
+  "研究内容二：移动群体感知": [
+    "Binhui Xie; Longhui Yuan; Shuang Li; Chi Harold Liu; Xinjing Cheng; Towards Fewer Annotations: Active Learning via Region Impurity and Prediction Uncertainty for Domain Adaptive Semantic Segmentation, IEEE CVPR 2022. (CCF-A)",
+    "Fangrui Lv; Jian Liang; Shuang Li; Bin Zang; Chi Harold Liu; Ziteng Wang; Di Liu; Causality Inspired Representation Learning for Domain Generalization, IEEE CVPR 2022. (CCF-A)",
+    "Yuxiao Ye; Chi Harold Liu; Zipeng Dai; Jianxin Zhao; Ye Yuan; Guoren Wang; Jian Tang; Exploring both Individuality and Cooperation for Air-Ground Spatial Crowdsourcing by Multi-Agent Deep Reinforcement Learning, IEEE ICDE 2023. (CCF-A)",
+    "Yu Wang; Jingfei Wu; Xingyuan Hua; Chi Harold Liu; Guozheng Li; Jianxin Zhao; Ye Yuan; Guoren Wang; Air-Ground Collaborative Spatial Crowdsourcing with UAV Carriers by Geometric Graph Convolutional Multi-Agent Deep Reinforcement Learning, IEEE ICDE 2023. (CCF-A)",
+    "Yinuo Zhao; Chi Harold Liu; Tianjiao Yi; Guozheng Li; Dapeng Wu; Energy-Efficient Ground-Air-Space Vehicular Crowdsensing by Hierarchical Multi-Agent Deep Reinforcement Learning With Diffusion Models, IEEE JSAC, 2024. (CCF-A)"
+  ]
+};
+  const patentGroups = {
+  "研究内容一": [
+    "孙嘉徽; 金海明; 范桂云, 无人机群智感知调度方法、系统、设备及介质， 2022-6-1，中国, 202211445408.0.",
+    "金海明; 范桂云; 张永奎; 王孝诚, 一种基于智能小车和IR-UWB 雷达的沙地浅埋垃圾检测方法及系统，2023-8-10，中国, 202311008795.6.",
+    "金海明; 丁榕; 范桂云; 沈定满, 一种基于FMCW 毫米波雷达的旋转物体转速感知方法和系统，2023-5-15，中国, 202310547197.X.",
+    "金海明; 丁榕; 范桂云; 王孝诚; 张永奎, 一种土壤湿度感知方法、系统、设备及介质，2023-3-2，中国, 202310202422.6.",
+    "金海明; 丁榕; 范桂云; 王孝诚, 一种基于FMCW 毫米波雷达和惯性测量单元的自位姿估计方法和系统，2023-11-7，中国, 202311479645.3.",
+    "金海明; 范桂云; 吕嘉溪, 基于毫米波雷达的中继反射面重建方法和系统， 2024-12-27，中国, 202411951313.5.",
+    "余北辰；金海明；范桂云，基于非视距感知增强的移动机器人转角导航方法及系统，申请号：CN202511742901.2",
+    "金海明；范桂云；丁榕，低功耗、全栈式、多功能无线射频感知系统及方法， 申请号：CN202510298821.6"
+  ],
+  "研究内容二": [
+    "叶语霄; 刘驰; 王昊, 一种保障元宇宙应用信息质量的无人群体感知方法， 2023-8-2，中国，202311056761.4.",
+    "徐奕东; 韩锐; 刘驰, 一种面向深度学习模型的边缘端重训练内存配置优化方法，2023-10-26，中国，202311396860.7."
+  ]
+};
+
+  function normalize(str) {
+    return (str || '').toLowerCase();
+  }
+
+  function renderGroup(container, groups, query) {
+    container.innerHTML = '';
+    const q = normalize(query);
+    Object.keys(groups).forEach(groupName => {
+      const items = (groups[groupName] || []).filter(it => {
+        if (!q) return true;
+        return normalize(it).includes(q);
+      });
+      const section = document.createElement('details');
+      section.open = true;
+      section.className = 'rounded-lg border border-gray-200 bg-white mb-2';
+      const summary = document.createElement('summary');
+      summary.className = 'cursor-pointer select-none px-4 py-3 font-semibold text-gray-800 flex items-center justify-between';
+      summary.innerHTML = `<span>${groupName}</span><span class="text-xs text-gray-500">${items.length} 条</span>`;
+      section.appendChild(summary);
+
+      const ul = document.createElement('ul');
+      ul.className = 'px-4 pb-4 space-y-3';
+      items.forEach((it, idx) => {
+        const li = document.createElement('li');
+        li.className = 'leading-relaxed border-b border-gray-50 pb-2 last:border-0';
+        li.innerHTML = `<span class="text-bit-green font-bold mr-2">${idx+1}.</span><span>${it}</span>`;
+        ul.appendChild(li);
+      });
+      if (items.length === 0) {
+        const empty = document.createElement('div');
+        empty.className = 'px-4 pb-4 text-sm text-gray-500';
+        empty.textContent = '无匹配条目';
+        section.appendChild(empty);
+      } else {
+        section.appendChild(ul);
+      }
+      container.appendChild(section);
+    });
+  }
+
+  const paperContainer = document.getElementById('paper-list');
+  const patentContainer = document.getElementById('patent-list');
+  const paperSearch = document.getElementById('paper-search');
+  const patentSearch = document.getElementById('patent-search');
+
+  if (paperContainer) {
+    renderGroup(paperContainer, paperGroups, '');
+    if (paperSearch) {
+      paperSearch.addEventListener('input', (e) => renderGroup(paperContainer, paperGroups, e.target.value));
+    }
+  }
+  if (patentContainer) {
+    renderGroup(patentContainer, patentGroups, '');
+    if (patentSearch) {
+      patentSearch.addEventListener('input', (e) => renderGroup(patentContainer, patentGroups, e.target.value));
+    }
+  }
+})();
+  </script>
+ </body>
+</html>
